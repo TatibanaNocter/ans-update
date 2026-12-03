@@ -3,17 +3,103 @@
   "updatedAt": "2026-12-03",
   "defaultUrl": "",
   "tools": [
-    { "id": "core",            "name": "AVENIX STUDIO",        "version": "2.4.1", "url": "", "note": "" },
-    { "id": "outfit",          "name": "ANS Outfit",           "version": "1.4.8", "url": "", "note": "" },
-    { "id": "dressfitter",     "name": "ANS Dress Fitter",     "version": "2.8.2", "url": "", "note": "" },
-    { "id": "lighting",        "name": "ANS Lighting",         "version": "1.2.4", "url": "", "note": "" },
-    { "id": "quest",           "name": "ANS Quest Converter",  "version": "1.1.4", "url": "", "note": "" },
-    { "id": "vrm",             "name": "ANS VRM Converter",    "version": "1.0.6", "url": "", "note": "" },
-    { "id": "pmx",             "name": "ANS PMX Converter",    "version": "1.0.7", "url": "", "note": "" },
-    { "id": "shaderfit",       "name": "ANS Shader Fit",       "version": "1.0.3", "url": "", "note": "" },
-    { "id": "doctor",          "name": "ANS Doctor",           "version": "1.3.2", "url": "", "note": "" },
-    { "id": "face",            "name": "ANS Face",             "version": "1.2.1", "url": "", "note": "" },
-    { "id": "itemholder",      "name": "ANS Item Holder",      "version": "1.6.2", "url": "", "note": "" },
-    { "id": "paramcompressor", "name": "ANS Param Compressor", "version": "1.3.2", "url": "", "note": "" }
+    {
+      "id": "core",
+      "name": "AVENIX STUDIO",
+      "version": "2.4.5",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "outfit",
+      "name": "ANS Outfit",
+      "version": "1.4.8",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "dressfitter",
+      "name": "ANS Dress Fitter",
+      "version": "2.9.1",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "lighting",
+      "name": "ANS Lighting",
+      "version": "1.2.4",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "quest",
+      "name": "ANS Quest Converter",
+      "version": "1.1.4",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "vrm",
+      "name": "ANS VRM Converter",
+      "version": "1.0.6",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "pmx",
+      "name": "ANS PMX Converter",
+      "version": "1.0.7",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "shaderfit",
+      "name": "ANS Shader Fit",
+      "version": "1.0.3",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "doctor",
+      "name": "ANS Doctor",
+      "version": "1.4.0",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "face",
+      "name": "ANS Face",
+      "version": "1.2.1",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "itemholder",
+      "name": "ANS Item Holder",
+      "version": "1.6.2",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "paramcompressor",
+      "name": "ANS Param Compressor",
+      "version": "1.3.2",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "photostudio",
+      "name": "ANS Photo Studio",
+      "version": "0.2.1-beta",
+      "url": "",
+      "note": ""
+    },
+    {
+      "id": "exporter",
+      "name": "ANS VRChat Exporter",
+      "version": "1.0.0",
+      "url": "",
+      "note": ""
+    }
   ]
 }
